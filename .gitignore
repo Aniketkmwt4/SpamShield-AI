@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Optional temporary files
+*.log
+*.tmp
+
+# Antigravity local files
+.agents/
+skills-lock.json
+.venv/
+__pycache__/
+*.pyc
+.env
